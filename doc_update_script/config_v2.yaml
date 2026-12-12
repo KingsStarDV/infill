@@ -74,3 +74,8 @@ Cartesian Gantry Slinger:
     description: "Slinging gantrys and not beds"
     repository: "https://github.com/firesareba/Cartesian-Gantry-Slinger/blob/main/journal.md"
     file_name: Cartesian-Gantry-Slinger.md
+FABRv2:
+    title: "FABRv2"
+    description: "Easy to build cartesian 3D Printer, with features like auto levelling."
+    repository: "https://github.com/KingsStarDV/FABRv2/blob/main/JOURNAL.md"
+    file_name: JOURNAL.md
